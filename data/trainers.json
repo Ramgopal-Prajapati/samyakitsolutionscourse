@@ -1,0 +1,125 @@
+{
+  "notice": "Placeholder trainer profiles for Samyak IT Solutions Pvt. Ltd. Replace placeholder names, photos, experience, and LinkedIn URLs with verified institute faculty details before publishing.",
+  "trainers": [
+    {
+      "id": "trainer-data-ai",
+      "name": "Data Science & AI Lead Mentor [Placeholder]",
+      "designation": "Lead Faculty — Data Science, Machine Learning & Generative AI",
+      "department": "technical",
+      "photo": "assets/images/trainer-placeholder.svg",
+      "experience": "[Editable: Update verified years of industry & training experience]",
+      "skills": ["Python", "NumPy & Pandas", "SQL", "Scikit-learn", "TensorFlow", "Generative AI", "Power BI"],
+      "specializations": ["Applied Data Science", "Predictive Modelling", "LLM & Prompt Workflows"],
+      "coursesTaught": [
+        "data-science",
+        "data-analytics",
+        "artificial-intelligence",
+        "generative-ai",
+        "machine-learning",
+        "power-bi",
+        "advanced-excel-technical"
+      ],
+      "bio": "Placeholder faculty profile for the Data Science, AI, and Business Intelligence track at Samyak IT Solutions Pvt. Ltd., Vijay Nagar, Indore. Update with actual faculty biography and credentials.",
+      "linkedin": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "trainer-fullstack-web",
+      "name": "Full Stack Web Lead Mentor [Placeholder]",
+      "designation": "Lead Faculty — Full Stack, MERN & Modern Web Engineering",
+      "department": "technical",
+      "photo": "assets/images/trainer-placeholder.svg",
+      "experience": "[Editable: Update verified years of industry & training experience]",
+      "skills": ["HTML5 & CSS3", "JavaScript ES6+", "React", "Node.js", "Express.js", "MongoDB", "SQL"],
+      "specializations": ["Frontend Architecture", "REST API Design", "Full Stack Deployment"],
+      "coursesTaught": [
+        "full-stack-web-development",
+        "mern-stack-development",
+        "frontend-development",
+        "backend-development"
+      ],
+      "bio": "Placeholder faculty profile for Web Development tracks at Samyak IT Solutions Pvt. Ltd. Update with actual trainer identity, portfolio, and verified credentials.",
+      "linkedin": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "trainer-core-programming",
+      "name": "Core Programming & DSA Mentor [Placeholder]",
+      "designation": "Lead Faculty — Python, Java, C/C++ & Problem Solving",
+      "department": "technical",
+      "photo": "assets/images/trainer-placeholder.svg",
+      "experience": "[Editable: Update verified years of industry & training experience]",
+      "skills": ["C", "C++", "Core & Advanced Java", "Python", "Data Structures", "Algorithms", "SQL"],
+      "specializations": ["Programming Logic Building", "Object-Oriented Design", "Technical Coding Prep"],
+      "coursesTaught": [
+        "python-programming",
+        "java-programming",
+        "c-programming",
+        "cpp-programming",
+        "dsa-problem-solving",
+        "sql-database-management"
+      ],
+      "bio": "Placeholder faculty profile for Core Programming and DSA tracks at Samyak IT Solutions Pvt. Ltd. Update with actual faculty profile before going live.",
+      "linkedin": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "trainer-cloud-qa-security",
+      "name": "Cloud, Cyber Security & QA Mentor [Placeholder]",
+      "designation": "Lead Faculty — Cloud Computing, Cyber Security & Software Testing",
+      "department": "technical",
+      "photo": "assets/images/trainer-placeholder.svg",
+      "experience": "[Editable: Update verified years of industry & training experience]",
+      "skills": ["Linux", "AWS / Cloud Basics", "Networking", "OWASP Security", "Manual Testing", "Selenium"],
+      "specializations": ["Cloud Infrastructure", "Security Auditing Fundamentals", "QA Automation"],
+      "coursesTaught": [
+        "cloud-computing",
+        "cyber-security",
+        "software-testing"
+      ],
+      "bio": "Placeholder faculty profile for Cloud, Cyber Security, and Software Testing programs. Replace with verified trainer name, photo, and credentials.",
+      "linkedin": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "trainer-accounting-finance",
+      "name": "Accounts, GST & Finance Mentor [Placeholder]",
+      "designation": "Lead Faculty — Tally Prime, GST, Excel & Financial Modelling",
+      "department": "non-technical",
+      "photo": "assets/images/trainer-placeholder.svg",
+      "experience": "[Editable: Update verified years of industry & training experience]",
+      "skills": ["Tally Prime", "GST Filing Concepts", "TDS & Payroll", "Advanced Excel", "Financial Modelling", "Banking Operations"],
+      "specializations": ["Practical Bookkeeping", "Taxation Workflows", "Corporate Financial Models"],
+      "coursesTaught": [
+        "tally-prime",
+        "gst-accounting",
+        "advanced-excel",
+        "banking-finance",
+        "financial-modelling",
+        "ms-office"
+      ],
+      "bio": "Placeholder faculty profile for Commerce, Accounting, Banking, and Financial Modelling courses. Update with verified instructor details in data/trainers.json.",
+      "linkedin": "",
+      "isPlaceholder": true
+    },
+    {
+      "id": "trainer-marketing-hr-softskills",
+      "name": "Digital Marketing, HR & Communication Mentor [Placeholder]",
+      "designation": "Lead Faculty — Digital Marketing, HR Management & Soft Skills",
+      "department": "non-technical",
+      "photo": "assets/images/trainer-placeholder.svg",
+      "experience": "[Editable: Update verified years of industry & training experience]",
+      "skills": ["SEO & SEM", "Performance Marketing", "HR Operations", "Business Communication", "Interview Readiness"],
+      "specializations": ["Campaign Strategy", "Talent Lifecycle Management", "Workplace Communication"],
+      "coursesTaught": [
+        "digital-marketing",
+        "hr-management",
+        "business-communication",
+        "personality-development"
+      ],
+      "bio": "Placeholder faculty profile for Digital Marketing, HR Management, Business Communication, and Personality Development. Update with real trainer information.",
+      "linkedin": "",
+      "isPlaceholder": true
+    }
+  ]
+}

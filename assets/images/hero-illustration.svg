@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" width="680" height="520">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#14181f"/>
+    </linearGradient>
+    <linearGradient id="greenYellow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="640" height="480" rx="28" fill="url(#cardBg)" stroke="rgba(250,204,21,0.28)" stroke-width="2"/>
+  <circle cx="560" cy="110" r="85" fill="#22c55e" opacity="0.14"/>
+  <circle cx="110" cy="410" r="105" fill="#facc15" opacity="0.12"/>
+  <rect x="48" y="48" width="584" height="42" rx="12" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="76" cy="69" r="6" fill="#facc15"/>
+  <circle cx="98" cy="69" r="6" fill="#22c55e"/>
+  <circle cx="120" cy="69" r="6" fill="#ffffff"/>
+  <text x="340" y="74" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#d4d4d8" text-anchor="middle">Course Discovery &amp; Career Roadmap Explorer</text>
+
+  <rect x="64" y="120" width="260" height="92" rx="16" fill="rgba(34,197,94,0.12)" stroke="#22c55e" stroke-opacity="0.5"/>
+  <text x="86" y="150" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#4ade80">STEP 1 • DISCOVER</text>
+  <text x="86" y="175" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Explore 30 Career Tracks</text>
+  <text x="86" y="196" font-family="Inter, Arial, sans-serif" font-size="12" fill="#d4d4d8">20 Technical &amp; 10 Non-Technical</text>
+
+  <rect x="356" y="120" width="260" height="92" rx="16" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-opacity="0.5"/>
+  <text x="378" y="150" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#facc15">STEP 2 • ROADMAP</text>
+  <text x="378" y="175" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Stage-by-Stage Learning</text>
+  <text x="378" y="196" font-family="Inter, Arial, sans-serif" font-size="12" fill="#d4d4d8">Tools, Projects &amp; Job Roles</text>
+
+  <rect x="64" y="242" width="552" height="122" rx="18" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="88" y="274" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#a1a1aa">POPULAR LEARNING TRACKS</text>
+  <rect x="88" y="294" width="126" height="36" rx="10" fill="#16a34a"/>
+  <text x="151" y="317" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Data Science</text>
+  <rect x="228" y="294" width="126" height="36" rx="10" fill="#facc15"/>
+  <text x="291" y="317" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#09090b" text-anchor="middle">Full Stack</text>
+  <rect x="368" y="294" width="110" height="36" rx="10" fill="rgba(255,255,255,0.12)"/>
+  <text x="423" y="317" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Gen AI</text>
+  <rect x="492" y="294" width="104" height="36" rx="10" fill="rgba(255,255,255,0.12)"/>
+  <text x="544" y="317" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Tally / GST</text>
+
+  <rect x="64" y="390" width="552" height="76" rx="16" fill="rgba(22,163,74,0.16)" stroke="#22c55e" stroke-opacity="0.45"/>
+  <text x="88" y="422" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#facc15">1-on-1 Student Counselling • Vijay Nagar, Indore</text>
+  <text x="88" y="446" font-family="Inter, Arial, sans-serif" font-size="12" fill="#e4e4e7">Compare courses, take the guided finder quiz, or connect directly on WhatsApp &amp; Phone.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="tGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#tGrad)"/>
+  <circle cx="200" cy="155" r="56" fill="#18181b" stroke="url(#ringGrad)" stroke-width="4"/>
+  <path d="M96 340c0-57 46-98 104-98s104 41 104 98" fill="#18181b" stroke="url(#ringGrad)" stroke-width="4"/>
+  <rect x="70" y="346" width="260" height="32" rx="16" fill="#09090b" fill-opacity="0.9"/>
+  <text x="200" y="367" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#facc15" text-anchor="middle">Faculty Photo Placeholder</text>
+</svg>

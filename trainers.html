@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Trainers | Samyak IT Solutions Pvt. Ltd. — Vijay Nagar, Indore</title>
+  <meta name="description" content="Explore the faculty and mentor directory for technical and non-technical courses at Samyak IT Solutions Pvt. Ltd., Vijay Nagar, Indore." />
+  <meta property="og:title" content="Our Trainers | Samyak IT Solutions Pvt. Ltd." />
+  <meta property="og:description" content="Data-driven trainer directory across Data Science, Web Development, Programming, Cloud, Finance, and Soft Skills." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://example.com/trainers.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="header-mount"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="hero-badge"><i class="fa-solid fa-chalkboard-user"></i> Mentors &amp; Faculty</span>
+        <h1>Our Trainers Directory</h1>
+        <p>
+          Meet the domain-focused trainer roles supporting Technical and Non-Technical programs at Samyak IT Solutions Pvt. Ltd.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice-box" style="margin-bottom:2rem;">
+          <i class="fa-solid fa-circle-info"></i> <strong>Data-Driven Faculty Directory:</strong> These trainer entries are currently labelled placeholders loaded from <code>data/trainers.json</code>. Update each profile with verified faculty names, photographs, years of experience, and LinkedIn URLs before production launch.
+        </div>
+
+        <div class="dept-tabs" style="margin-bottom:1.75rem;" role="tablist" aria-label="Filter trainers by department">
+          <button type="button" class="dept-tab active" data-trainer-dept="all">All Faculty</button>
+          <button type="button" class="dept-tab" data-trainer-dept="technical">Technical Department</button>
+          <button type="button" class="dept-tab" data-trainer-dept="non-technical">Non-Technical Department</button>
+        </div>
+
+        <div class="grid-2" id="trainersGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/forms.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const cfg = window.SAMYAK_CONFIG;
+      const esc = cfg.escapeHtml;
+      const grid = document.getElementById("trainersGrid");
+      if (!grid) return;
+
+      let trainers = [];
+      let coursesMap = new Map();
+      let activeDept = "all";
+
+      function render() {
+        const list = trainers.filter((t) => activeDept === "all" || t.department === activeDept);
+        grid.innerHTML = list
+          .map(
+            (t) => `
+              <article class="trainer-card">
+                <div class="trainer-top">
+                  <img
+                    src="${esc(t.photo)}"
+                    alt="${esc(t.name)}"
+                    class="trainer-avatar"
+                    onerror="this.onerror=null;this.src='assets/images/trainer-placeholder.svg';"
+                  />
+                  <div>
+                    ${t.isPlaceholder ? `<span class="placeholder-pill">Placeholder Profile (Editable)</span>` : ""}
+                    <h2 style="font-size:1.18rem;margin:0.25rem 0 0.15rem;">${esc(t.name)}</h2>
+                    <p style="font-size:0.88rem;margin:0;color:var(--blue-600);font-weight:600;">${esc(t.designation)}</p>
+                  </div>
+                </div>
+
+                <p style="font-size:0.9rem;margin:0;"><strong>Experience:</strong> ${esc(t.experience)}</p>
+                <p style="font-size:0.9rem;margin:0;"><strong>Expertise:</strong> ${esc((t.specializations || []).join(", "))}</p>
+
+                <div class="skill-tags" style="margin-bottom:0;">
+                  ${(t.skills || []).map((s) => `<span class="skill-tag">${esc(s)}</span>`).join("")}
+                </div>
+
+                <div>
+                  <strong style="font-size:0.85rem;display:block;margin-bottom:0.4rem;">Courses Taught:</strong>
+                  <div class="recent-strip">
+                    ${(t.coursesTaught || [])
+                      .map((slug) => {
+                        const title = coursesMap.get(slug) || slug;
+                        return `<a class="recent-chip" style="font-size:0.8rem;padding:0.35rem 0.7rem;" href="course.html?course=${encodeURIComponent(slug)}">${esc(title)}</a>`;
+                      })
+                      .join("")}
+                  </div>
+                </div>
+
+                <p style="font-size:0.88rem;margin:0;">${esc(t.bio)}</p>
+
+                <div style="margin-top:auto;padding-top:0.5rem;">
+                  ${
+                    t.linkedin
+                      ? `<a href="${esc(t.linkedin)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-linkedin"></i> LinkedIn Profile</a>`
+                      : `<span style="font-size:0.82rem;color:var(--text-muted);"><i class="fa-brands fa-linkedin"></i> LinkedIn link to be added in <code>data/trainers.json</code></span>`
+                  }
+                </div>
+              </article>
+            `
+          )
+          .join("");
+      }
+
+      try {
+        const [tData, cData] = await Promise.all([
+          cfg.fetchJson("data/trainers.json"),
+          cfg.fetchJson("data/courses.json")
+        ]);
+        trainers = tData.trainers || [];
+        (cData.courses || []).forEach((c) => coursesMap.set(c.slug, c.name));
+        render();
+
+        document.querySelectorAll("[data-trainer-dept]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            activeDept = btn.dataset.trainerDept || "all";
+            document.querySelectorAll("[data-trainer-dept]").forEach((b) => b.classList.toggle("active", b === btn));
+            render();
+          });
+        });
+      } catch (err) {
+        grid.innerHTML = `<div class="notice-box">Could not load trainer profiles: ${esc(err.message)}</div>`;
+      }
+    });
+  </script>
+</body>
+</html>

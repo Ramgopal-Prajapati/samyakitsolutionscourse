@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460">
+  <defs>
+    <linearGradient id="cGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="460" rx="24" fill="url(#cGrad)"/>
+  <circle cx="590" cy="95" r="110" fill="#facc15" opacity="0.14"/>
+  <circle cx="130" cy="370" r="120" fill="#22c55e" opacity="0.14"/>
+  <rect x="80" y="75" width="560" height="270" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(250,204,21,0.3)"/>
+  <text x="360" y="135" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Samyak IT Solutions Pvt. Ltd.</text>
+  <text x="360" y="168" font-family="Inter, Arial, sans-serif" font-size="15" fill="#facc15" text-anchor="middle">Vijay Nagar, Indore Campus</text>
+  <rect x="140" y="205" width="135" height="90" rx="12" fill="rgba(34,197,94,0.16)" stroke="#22c55e" stroke-opacity="0.5"/>
+  <text x="207" y="245" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Hands-On</text>
+  <text x="207" y="266" font-family="Inter, Arial, sans-serif" font-size="12" fill="#e4e4e7" text-anchor="middle">Lab Sessions</text>
+  <rect x="292" y="205" width="135" height="90" rx="12" fill="rgba(250,204,21,0.14)" stroke="#facc15" stroke-opacity="0.5"/>
+  <text x="359" y="245" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#facc15" text-anchor="middle">Project-Based</text>
+  <text x="359" y="266" font-family="Inter, Arial, sans-serif" font-size="12" fill="#e4e4e7" text-anchor="middle">Mentorship</text>
+  <rect x="444" y="205" width="135" height="90" rx="12" fill="rgba(255,255,255,0.1)" stroke="#ffffff" stroke-opacity="0.35"/>
+  <text x="511" y="245" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Career</text>
+  <text x="511" y="266" font-family="Inter, Arial, sans-serif" font-size="12" fill="#e4e4e7" text-anchor="middle">Counselling</text>
+  <text x="360" y="400" font-family="Inter, Arial, sans-serif" font-size="13" fill="#d4d4d8" text-anchor="middle">PU-4, MZ-5, Plot No. 7, Sagun Tower, Vijay Nagar, Indore (MP) - 452010</text>
+</svg>

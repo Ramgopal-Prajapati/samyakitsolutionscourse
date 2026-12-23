@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace https://example.com with your actual live domain before deployment -->
+  <url><loc>https://example.com/index.html</loc></url>
+  <url><loc>https://example.com/skill-quiz.html</loc></url>
+  <url><loc>https://example.com/about.html</loc></url>
+  <url><loc>https://example.com/trainers.html</loc></url>
+  <url><loc>https://example.com/contact.html</loc></url>
+  <url><loc>https://example.com/course.html?course=data-science</loc></url>
+  <url><loc>https://example.com/course.html?course=data-analytics</loc></url>
+  <url><loc>https://example.com/course.html?course=artificial-intelligence</loc></url>
+  <url><loc>https://example.com/course.html?course=generative-ai</loc></url>
+  <url><loc>https://example.com/course.html?course=machine-learning</loc></url>
+  <url><loc>https://example.com/course.html?course=python-programming</loc></url>
+  <url><loc>https://example.com/course.html?course=java-programming</loc></url>
+  <url><loc>https://example.com/course.html?course=c-programming</loc></url>
+  <url><loc>https://example.com/course.html?course=cpp-programming</loc></url>
+  <url><loc>https://example.com/course.html?course=full-stack-web-development</loc></url>
+  <url><loc>https://example.com/course.html?course=mern-stack-development</loc></url>
+  <url><loc>https://example.com/course.html?course=frontend-development</loc></url>
+  <url><loc>https://example.com/course.html?course=backend-development</loc></url>
+  <url><loc>https://example.com/course.html?course=sql-database-management</loc></url>
+  <url><loc>https://example.com/course.html?course=power-bi</loc></url>
+  <url><loc>https://example.com/course.html?course=advanced-excel-technical</loc></url>
+  <url><loc>https://example.com/course.html?course=cloud-computing</loc></url>
+  <url><loc>https://example.com/course.html?course=cyber-security</loc></url>
+  <url><loc>https://example.com/course.html?course=software-testing</loc></url>
+  <url><loc>https://example.com/course.html?course=dsa-problem-solving</loc></url>
+  <url><loc>https://example.com/course.html?course=tally-prime</loc></url>
+  <url><loc>https://example.com/course.html?course=gst-accounting</loc></url>
+  <url><loc>https://example.com/course.html?course=advanced-excel</loc></url>
+  <url><loc>https://example.com/course.html?course=banking-finance</loc></url>
+  <url><loc>https://example.com/course.html?course=financial-modelling</loc></url>
+  <url><loc>https://example.com/course.html?course=hr-management</loc></url>
+  <url><loc>https://example.com/course.html?course=digital-marketing</loc></url>
+  <url><loc>https://example.com/course.html?course=business-communication</loc></url>
+  <url><loc>https://example.com/course.html?course=personality-development</loc></url>
+  <url><loc>https://example.com/course.html?course=ms-office</loc></url>
+</urlset>

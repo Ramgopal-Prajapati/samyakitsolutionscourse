@@ -1,0 +1,120 @@
+/* ==========================================================================
+   ANIMATIONS, FLYING SCROLL REVEALS, CURSOR FOG & MOTION PREFERENCES
+   ========================================================================== */
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes pulseSoft {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45); }
+  50% { box-shadow: 0 0 0 12px rgba(22, 163, 74, 0); }
+}
+
+.anim-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.fab-whatsapp {
+  animation: pulseSoft 2.8s infinite;
+}
+
+/* Cursor Fog Canvas Overlay */
+#cursorFogCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Flying Scroll-Reveal Animations */
+body.motion-fx-on .fly-item {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition:
+    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fly-delay, 0ms),
+    opacity 0.58s ease var(--fly-delay, 0ms);
+}
+
+body.motion-fx-on .fly-item[data-fly="up"] {
+  transform: translate3d(0, 42px, 0) scale(0.97);
+}
+
+body.motion-fx-on .fly-item[data-fly="left"] {
+  transform: translate3d(-48px, 16px, 0) scale(0.97);
+}
+
+body.motion-fx-on .fly-item[data-fly="right"] {
+  transform: translate3d(48px, 16px, 0) scale(0.97);
+}
+
+body.motion-fx-on .fly-item[data-fly="zoom"] {
+  transform: translate3d(0, 22px, 0) scale(0.9);
+}
+
+body.motion-fx-on .fly-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Interactive Card Hover Glow */
+.card-hover-lift,
+.feature-card,
+.course-card,
+.tech-card,
+.project-card,
+.roadmap-stage {
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease,
+    border-color 0.24s ease;
+}
+
+.feature-card:hover,
+.course-card:hover,
+.tech-card:hover,
+.project-card:hover {
+  border-color: rgba(22, 163, 74, 0.45);
+}
+
+/* Floating Motion FX Toggle Button */
+.fab-fx {
+  background: #09090b;
+  color: #facc15;
+  border: 1.5px solid rgba(250, 204, 21, 0.6);
+  font-size: 0.95rem;
+}
+
+.fab-fx.fx-off {
+  background: #52525b;
+  color: #ffffff;
+  border-color: transparent;
+  opacity: 0.85;
+}
+
+/* Respect user reduced motion setting or manual FX Off */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  #cursorFogCanvas {
+    display: none !important;
+  }
+
+  body.motion-fx-on .fly-item {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

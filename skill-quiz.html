@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill Practice Quiz | Samyak IT Solutions Pvt. Ltd. — Indore</title>
+  <meta name="description" content="Test your readiness across Python, Data Science, Web Development, Java & DSA, SQL, Cloud, Tally & GST, and Digital Marketing with instant explanations and course recommendations." />
+  <meta property="og:title" content="Skill Practice Quiz | Samyak IT Solutions Pvt. Ltd." />
+  <meta property="og:description" content="Interactive practice quizzes across Technical and Non-Technical tracks with instant scoring and explanations." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://example.com/skill-quiz.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="hero-badge"><i class="fa-solid fa-award"></i> Self-Assessment &amp; Practice</span>
+        <h1>Interactive Skill Practice Quiz</h1>
+        <p>
+          Check your current knowledge across Technical and Non-Technical domains, read instant explanations, and discover the best learning roadmap for your level.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:960px;">
+        <!-- Start Screen -->
+        <div class="skill-quiz-shell" id="sqStartView">
+          <span class="eyebrow"><i class="fa-solid fa-layer-group"></i> Step 1: Choose a Track</span>
+          <h2 style="font-size:1.6rem;">Select Your Quiz Topic</h2>
+          <p style="margin-bottom:1.25rem;">Each practice quiz includes 8 curated questions with instant explanations and a downloadable practice summary card.</p>
+
+          <div class="form-group" style="max-width:420px;margin-bottom:1.35rem;">
+            <label for="sqStudentName">Your Name (for your Practice Summary Card)</label>
+            <input id="sqStudentName" type="text" class="form-control" placeholder="e.g. Aarav Sharma" />
+          </div>
+
+          <div class="sq-topic-grid" id="sqTopicGrid"></div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
+            <button type="button" class="btn btn-primary" id="sqStartBtn">
+              <i class="fa-solid fa-play"></i> Start Practice Quiz
+            </button>
+            <a href="index.html#course-quiz" class="btn btn-secondary">
+              <i class="fa-solid fa-compass"></i> Looking for Course Finder Quiz Instead?
+            </a>
+          </div>
+        </div>
+
+        <!-- Active Question Screen -->
+        <div class="skill-quiz-shell" id="sqActiveView" style="display:none;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;margin-bottom:1rem;">
+            <span class="eyebrow" id="sqTopicBadge" style="margin:0;">Topic</span>
+            <strong id="sqProgressText" style="color:var(--blue-600);font-size:0.92rem;">Question 1 of 8</strong>
+          </div>
+          <div class="sq-progress-bar">
+            <div class="sq-progress-fill" id="sqProgressFill"></div>
+          </div>
+
+          <h2 id="sqQuestionText" style="font-size:1.3rem;margin-block:1.25rem;"></h2>
+          <div id="sqOptionsList" style="display:grid;gap:0.75rem;margin-bottom:1.5rem;"></div>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;">
+            <button type="button" class="btn btn-secondary" id="sqPrevBtn">
+              <i class="fa-solid fa-arrow-left"></i> Previous
+            </button>
+            <div style="display:flex;gap:0.65rem;">
+              <button type="button" class="btn btn-secondary" id="sqNextBtn">
+                Next <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <button type="button" class="btn btn-primary" id="sqFinishBtn" style="display:none;">
+                <i class="fa-solid fa-check-double"></i> View Score &amp; Review
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results & Review Screen -->
+        <div class="skill-quiz-shell" id="sqResultView" style="display:none;">
+          <div style="text-align:center;margin-bottom:1.5rem;">
+            <span class="eyebrow"><i class="fa-solid fa-chart-simple"></i> Assessment Complete</span>
+            <h2 id="sqScoreHeading" style="font-size:1.9rem;">Your Score</h2>
+            <p id="sqScoreFeedback" style="max-width:620px;margin-inline:auto;"></p>
+          </div>
+
+          <div class="sq-cert-wrap">
+            <canvas id="sqCertCanvas" width="900" height="500" aria-label="Practice Quiz Summary Card"></canvas>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.75rem;margin-bottom:2rem;">
+            <button type="button" class="btn btn-primary" id="sqDownloadCardBtn">
+              <i class="fa-solid fa-download"></i> Download Summary Card (PNG)
+            </button>
+            <a href="course.html?course=data-science" id="sqExploreCourseBtn" class="btn btn-secondary">
+              <i class="fa-solid fa-route"></i> Explore Matching Course Roadmap
+            </a>
+            <button type="button" class="btn btn-secondary" id="sqRetryBtn">
+              <i class="fa-solid fa-rotate-right"></i> Try Another Topic
+            </button>
+          </div>
+
+          <h3 style="font-size:1.25rem;margin-bottom:1rem;">Answer Review &amp; Explanations</h3>
+          <div id="sqReviewList" style="display:grid;gap:0.9rem;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/skill-quiz.js"></script>
+</body>
+</html>

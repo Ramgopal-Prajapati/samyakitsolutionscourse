@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samyak IT Solutions Pvt. Ltd. | Course Discovery &amp; Student Counselling Platform</title>
+  <meta name="description" content="Explore 30 technical and non-technical career courses at Samyak IT Solutions Pvt. Ltd., Vijay Nagar, Indore. Discover learning roadmaps, compare programs, take the course finder quiz, and connect with counsellors." />
+  <meta property="og:title" content="Samyak IT Solutions Pvt. Ltd. — Course Discovery &amp; Student Counselling" />
+  <meta property="og:description" content="Build Your Skills. Discover Your Career. Shape Your Future. Explore Data Science, Full Stack, AI, Python, Tally Prime, GST, Digital Marketing &amp; more in Indore." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://example.com/index.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- External Libraries -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Platform Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Structured Data (Accurate Institute Metadata Only) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Samyak IT Solutions Pvt. Ltd.",
+      "telephone": "+91-7898977494",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "PU-4, MZ-5, Plot No. 7, Sagun Tower, Vijay Nagar",
+        "addressLocality": "Indore",
+        "addressRegion": "Madhya Pradesh",
+        "postalCode": "452010",
+        "addressCountry": "IN"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="header-mount"></div>
+
+  <main id="main-content">
+    <!-- B. HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">
+            <i class="fa-solid fa-compass"></i> Samyak IT Solutions Pvt. Ltd. • Vijay Nagar, Indore
+          </span>
+          <h1 class="hero-title">
+            Build Your Skills. <span class="text-gradient">Discover Your Career.</span> Shape Your Future.
+          </h1>
+          <div class="hero-typed-line">
+            <i class="fa-solid fa-terminal"></i>
+            <span id="heroTyped"></span>
+          </div>
+          <p class="hero-subtitle">
+            Explore industry-relevant technical and professional courses designed to help you develop practical skills and move confidently towards your career goals.
+          </p>
+
+          <form class="hero-search-form" id="heroSearchForm" role="search" aria-label="Search courses">
+            <input
+              type="search"
+              id="heroSearchInput"
+              class="hero-search-input"
+              placeholder="Search Python, Data Science, MERN, Tally, Digital Marketing..."
+              aria-label="Search courses by name or skill"
+            />
+            <button type="submit" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-magnifying-glass"></i> Find Course
+            </button>
+          </form>
+
+          <div class="hero-ctas">
+            <a href="#course-explorer" class="btn btn-primary">
+              <i class="fa-solid fa-layer-group"></i> Explore Courses
+            </a>
+            <button type="button" class="btn btn-outline-light" data-open-enquiry="Career Counselling">
+              <i class="fa-solid fa-comments"></i> Talk to Counsellor
+            </button>
+            <a href="tel:+917898977494" class="btn btn-outline-light">
+              <i class="fa-solid fa-phone"></i> 7898977494
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-pill">
+              <strong>30 Courses</strong>
+              <span>20 Technical &amp; 10 Non-Technical</span>
+            </div>
+            <div class="highlight-pill">
+              <strong>Stage Roadmaps</strong>
+              <span>Clear Tools, Projects &amp; Roles</span>
+            </div>
+            <div class="highlight-pill">
+              <strong>1-on-1 Guidance</strong>
+              <span>Vijay Nagar, Indore Campus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-card anim-float" data-aos="fade-left">
+          <img
+            src="assets/images/hero-illustration.svg"
+            alt="Interactive course discovery and career roadmap preview for Samyak IT Solutions Pvt. Ltd."
+            width="680"
+            height="520"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- RECENTLY VIEWED (Shown automatically via localStorage when user visits courses) -->
+    <section class="section section-soft" id="recentlyViewedSection" style="display:none;padding-block:2rem;">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:0.85rem;">
+          <h2 style="font-size:1.15rem;margin:0;"><i class="fa-solid fa-clock-rotate-left" style="color:var(--blue-600);"></i> Recently Viewed Courses</h2>
+        </div>
+        <div class="recent-strip" id="recentlyViewedStrip"></div>
+      </div>
+    </section>
+
+    <!-- C. WHY CHOOSE SAMYAK -->
+    <section class="section" id="why-samyak">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-star"></i> Learning Philosophy</span>
+          <h2 class="section-title">Why Choose Samyak IT Solutions</h2>
+          <p class="section-subtitle">
+            Every program focuses on clarity, structured practice, and transparent student counselling rather than rushed theory.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="feature-card" data-aos="fade-up">
+            <div class="icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Practical Learning</h3>
+            <p>Concepts are reinforced with daily coding labs, software exercises, and live troubleshooting rather than passive slides.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="icon-box"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Industry-Oriented Curriculum</h3>
+            <p>Stage-by-stage learning roadmaps aligned with the tools, workflows, and problem areas used in modern teams.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon-box"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <h3>Experienced Trainers</h3>
+            <p>Guided mentorship focused on building foundational understanding, clean coding or accounting habits, and doubt resolution.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up">
+            <div class="icon-box"><i class="fa-solid fa-diagram-project"></i></div>
+            <h3>Project-Based Training</h3>
+            <p>Learners complete 4–6 practical projects or case studies per track so they can demonstrate real capability in interviews.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="icon-box"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>Flexible Learning Options</h3>
+            <p>Choose from offline classroom training in Vijay Nagar, Indore, live online, or hybrid formats based on batch availability.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon-box"><i class="fa-solid fa-compass"></i></div>
+            <h3>Career Guidance</h3>
+            <p>Honest 1-on-1 counselling to match your qualification, current level, and career goal to the right course track.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. COURSE EXPLORER -->
+    <section class="section section-soft" id="course-explorer">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-graduation-cap"></i> Interactive Course Explorer</span>
+          <h2 class="section-title">Discover Technical &amp; Non-Technical Courses</h2>
+          <p class="section-subtitle">
+            Switch departments, filter by specialization, search skills, compare up to 3 courses side by side, or open any course for its complete roadmap.
+          </p>
+        </div>
+
+        <div class="explorer-controls">
+          <div class="explorer-top-row">
+            <div class="dept-tabs" role="tablist" aria-label="Course Departments">
+              <button type="button" class="dept-tab active" data-dept="all" role="tab">All Courses (30)</button>
+              <button type="button" class="dept-tab" data-dept="technical" role="tab">Technical Department (20)</button>
+              <button type="button" class="dept-tab" data-dept="non-technical" role="tab">Non-Technical Department (10)</button>
+            </div>
+
+            <div class="explorer-search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="search"
+                id="courseSearchInput"
+                placeholder="Search course, skill, or tool... (Press /)"
+                aria-label="Filter courses by keyword"
+              />
+            </div>
+          </div>
+
+          <div class="category-pills" id="categoryPills" aria-label="Course Category Filters"></div>
+        </div>
+
+        <div class="explorer-meta">
+          <span id="courseResultCount" style="font-weight:600;">Loading courses...</span>
+          <span style="font-size:0.85rem;">Tip: Tick <strong>Add to Compare</strong> on 2–3 courses to view a side-by-side comparison.</span>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid"></div>
+      </div>
+    </section>
+
+    <!-- CAREER ROADMAP HIGHLIGHTS SLIDER (SWIPER) -->
+    <section class="section" id="career-tracks-preview">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-route"></i> Career Roadmap Previews</span>
+          <h2 class="section-title">Structured Paths from Fundamentals to Portfolio</h2>
+          <p class="section-subtitle">Preview how each specialization connects core skills, tools, and practical projects.</p>
+        </div>
+
+        <div class="swiper roadmapSwiper" aria-label="Featured Career Roadmaps">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="feature-card">
+                <span class="eyebrow">Data &amp; AI Track</span>
+                <h3>Data Science &amp; Analytics</h3>
+                <p>Programming Fundamentals &rarr; Python &rarr; Statistics &rarr; SQL &rarr; NumPy/Pandas &rarr; Power BI &rarr; Machine Learning &rarr; GenAI &rarr; Projects.</p>
+                <a href="course.html?course=data-science" class="btn btn-secondary btn-sm">View 10-Stage Roadmap</a>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="feature-card">
+                <span class="eyebrow">Web Engineering Track</span>
+                <h3>Full Stack &amp; MERN Stack</h3>
+                <p>HTML5 &rarr; Responsive CSS3 &rarr; JavaScript ES6+ &rarr; React &rarr; Node.js &amp; Express &rarr; SQL/MongoDB &rarr; Auth &amp; Deployment.</p>
+                <a href="course.html?course=full-stack-web-development" class="btn btn-secondary btn-sm">View Web Roadmap</a>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="feature-card">
+                <span class="eyebrow">Core Coding &amp; DSA</span>
+                <h3>Python, Java, C/C++ &amp; DSA</h3>
+                <p>Logic Building &rarr; Syntax &amp; Pointers/OOP &rarr; Collections/STL &rarr; Trees, Graphs &amp; DP &rarr; Interview Coding Patterns.</p>
+                <a href="course.html?course=dsa-problem-solving" class="btn btn-secondary btn-sm">View DSA Roadmap</a>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="feature-card">
+                <span class="eyebrow">Commerce &amp; Growth Track</span>
+                <h3>Tally Prime, GST &amp; Finance</h3>
+                <p>Accounting Rules &rarr; Vouchers &amp; Inventory &rarr; GST Invoicing &amp; 2B Reconciliation &rarr; Excel MIS &amp; Financial Modelling.</p>
+                <a href="course.html?course=tally-prime" class="btn btn-secondary btn-sm">View Accounting Roadmap</a>
+              </article>
+            </div>
+          </div>
+          <div class="swiper-pagination" style="position:relative;margin-top:1.25rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE RECOMMENDATION QUIZ -->
+    <section class="section section-dark" id="course-quiz">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> Interactive Course Finder</span>
+          <h2 class="section-title">Not Sure Which Course Fits You Best?</h2>
+          <p class="section-subtitle" style="color:#cbd5e1;">
+            Answer 4 quick questions to get transparent, rule-based course recommendations tailored to your background and goal.
+          </p>
+        </div>
+
+        <div class="quiz-card">
+          <form id="courseQuizForm">
+            <div class="quiz-grid">
+              <div class="quiz-field">
+                <label for="quizQual">1. Current Qualification / Stream</label>
+                <select id="quizQual" name="qualification" required>
+                  <option value="school">12th Pass / School Student</option>
+                  <option value="cs_it">Engineering / BCA / MCA / B.Sc (IT/CS)</option>
+                  <option value="commerce">B.Com / BBA / MBA / Arts / Commerce</option>
+                  <option value="working">Working Professional / Career Switcher</option>
+                </select>
+              </div>
+
+              <div class="quiz-field">
+                <label for="quizInterest">2. Area That Excites You Most</label>
+                <select id="quizInterest" name="interest" required>
+                  <option value="data_ai">Data, Analytics, AI &amp; Dashboards</option>
+                  <option value="web_software">Building Websites, Apps &amp; Coding</option>
+                  <option value="cloud_qa">Cloud, Cyber Security &amp; Software Testing</option>
+                  <option value="finance_accounts">Accounting, Tally, GST, Banking &amp; Finance</option>
+                  <option value="marketing_hr_comm">Digital Marketing, HR &amp; Communication Skills</option>
+                </select>
+              </div>
+
+              <div class="quiz-field">
+                <label for="quizSkill">3. Current Skill Level</label>
+                <select id="quizSkill" name="skill" required>
+                  <option value="beginner">Complete Beginner (Starting Fresh)</option>
+                  <option value="office">Comfortable with Basic Computer / Office Tools</option>
+                  <option value="coding">Knows Basic Programming (Loops, Functions)</option>
+                </select>
+              </div>
+
+              <div class="quiz-field">
+                <label for="quizGoal">4. Primary Career Goal</label>
+                <select id="quizGoal" name="goal" required>
+                  <option value="tech_ai">Move into Data, AI, or Cloud Roles</option>
+                  <option value="software_dev">Become a Software or Web Developer</option>
+                  <option value="finance_office">Build a Career in Accounts, Banking, or Finance</option>
+                  <option value="growth_softskills">Grow in Marketing, HR, or Communication Confidence</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
+              <button type="submit" class="btn btn-primary">
+                <i class="fa-solid fa-sparkles"></i> Get Course Suggestions
+              </button>
+              <a href="skill-quiz.html" class="btn btn-outline-light">
+                <i class="fa-solid fa-award"></i> Take Skill Practice Quiz
+              </a>
+            </div>
+          </form>
+
+          <div id="quizResults"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADABLE COURSE BROCHURES -->
+    <section class="section" id="brochures">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-file-pdf"></i> Offline Reference</span>
+          <h2 class="section-title">Downloadable Course Brochures</h2>
+          <p class="section-subtitle">Save our department overviews as PDF to share with family or review with our counselling team.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="brochure-card">
+            <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+            <h3>Technical Department Brochure</h3>
+            <p>Overview of all 20 technical tracks across Data &amp; AI, Programming, Web Development, Cloud, Security, and QA.</p>
+            <a href="assets/brochures/samyak-technical-courses-brochure.pdf" download class="btn btn-secondary btn-sm" style="margin-top:auto;">
+              <i class="fa-solid fa-download"></i> Download Technical PDF
+            </a>
+          </article>
+          <article class="brochure-card">
+            <div class="icon-box"><i class="fa-solid fa-calculator"></i></div>
+            <h3>Non-Technical Department Brochure</h3>
+            <p>Overview of all 10 commerce, finance, marketing, HR, office productivity, and communication tracks.</p>
+            <a href="assets/brochures/samyak-non-technical-courses-brochure.pdf" download class="btn btn-secondary btn-sm" style="margin-top:auto;">
+              <i class="fa-solid fa-download"></i> Download Non-Technical PDF
+            </a>
+          </article>
+          <article class="brochure-card">
+            <div class="icon-box"><i class="fa-solid fa-book-open"></i></div>
+            <h3>Complete Course &amp; Counselling Guide</h3>
+            <p>A concise one-page summary of all 30 courses, learning philosophy, and campus counselling contact details.</p>
+            <a href="assets/brochures/samyak-complete-course-guide.pdf" download class="btn btn-secondary btn-sm" style="margin-top:auto;">
+              <i class="fa-solid fa-download"></i> Download Complete Guide
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDENT TESTIMONIALS (AUTHENTIC APPROVED ONLY) -->
+    <section class="section section-soft" id="testimonials">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow"><i class="fa-solid fa-quote-left"></i> Student Voices</span>
+          <h2 class="section-title">Student Feedback &amp; Testimonials</h2>
+          <p class="section-subtitle">We publish only authentic, student-approved reviews rather than fabricated quotes.</p>
+        </div>
+
+        <div id="testimonialsMount"></div>
+      </div>
+    </section>
+
+    <!-- GENERAL COUNSELLING ENQUIRY & CAMPUS MAP -->
+    <section class="section" id="counselling-enquiry">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div class="form-card">
+            <span class="eyebrow"><i class="fa-solid fa-headset"></i> Free Student Counselling</span>
+            <h2 class="section-title" style="font-size:1.85rem;">Request a Callback or Campus Visit</h2>
+            <p style="margin-bottom:1.25rem;">
+              Unsure where to begin? Submit your enquiry and our Vijay Nagar, Indore counselling desk will help you map your learning plan.
+            </p>
+            <form class="samyak-enquiry-form" data-form-type="Homepage General Enquiry" novalidate>
+              <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="homeName">Student Name *</label>
+                  <input id="homeName" name="student_name" type="text" class="form-control" required placeholder="Your full name" />
+                </div>
+                <div class="form-group">
+                  <label for="homePhone">Mobile Number (10 digits) *</label>
+                  <input id="homePhone" name="mobile_number" type="tel" class="form-control" required placeholder="e.g. 9876543210" />
+                </div>
+                <div class="form-group">
+                  <label for="homeEmail">Email Address *</label>
+                  <input id="homeEmail" name="email" type="email" class="form-control" required placeholder="you@example.com" />
+                </div>
+                <div class="form-group">
+                  <label for="homeQual">Qualification *</label>
+                  <input id="homeQual" name="qualification" type="text" class="form-control" required placeholder="e.g. B.Tech / B.Com / 12th" />
+                </div>
+                <div class="form-group">
+                  <label for="homeCourse">Course Interested In *</label>
+                  <input id="homeCourse" name="course_name" type="text" class="form-control" required placeholder="e.g. Data Science / Tally Prime" />
+                </div>
+                <div class="form-group">
+                  <label for="homeMode">Preferred Learning Mode *</label>
+                  <select id="homeMode" name="learning_mode" class="form-control" required>
+                    <option value="">Select mode</option>
+                    <option value="Offline (Vijay Nagar, Indore)">Offline (Vijay Nagar, Indore)</option>
+                    <option value="Live Online">Live Online</option>
+                    <option value="Hybrid">Hybrid</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label for="homeMsg">Message / Career Goal</label>
+                  <textarea id="homeMsg" name="message" rows="3" class="form-control" placeholder="Tell us your background or questions"></textarea>
+                </div>
+              </div>
+              <div style="margin-top:1rem;">
+                <button type="submit" class="btn btn-primary btn-block">
+                  <i class="fa-solid fa-paper-plane"></i> Send General Enquiry
+                </button>
+              </div>
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div style="display:grid;gap:1.25rem;">
+            <div class="feature-card">
+              <span class="eyebrow"><i class="fa-solid fa-location-dot"></i> Campus Location</span>
+              <h3>Samyak IT Solutions Pvt. Ltd.</h3>
+              <p><strong>Address:</strong> PU-4, MZ-5, Plot No. 7, Sagun Tower, Vijay Nagar, Indore, Madhya Pradesh - 452010.</p>
+              <p style="margin-bottom:1rem;"><strong>Counselling Phone &amp; WhatsApp:</strong> <a href="tel:+917898977494" style="color:var(--blue-600);font-weight:700;">+91 78989 77494</a></p>
+              <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+                <a href="tel:+917898977494" class="btn btn-primary btn-sm"><i class="fa-solid fa-phone"></i> Call Now</a>
+                <a href="https://wa.me/917898977494?text=Hello%20Samyak%20IT%20Solutions%2C%20I%20would%20like%20counselling%20for%20a%20course." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=PU-4+MZ-5+Plot+No+7+Sagun+Tower+Vijay+Nagar+Indore+452010" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
+              </div>
+            </div>
+
+            <iframe
+              class="map-frame"
+              title="Samyak IT Solutions Pvt. Ltd. Vijay Nagar Indore Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Sagun%20Tower%20PU-4%20Plot%207%20Vijay%20Nagar%20Indore%20452010&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- COURSE COMPARISON DOCK & MODAL -->
+  <div class="compare-dock" id="compareDock" role="region" aria-label="Course Comparison Bar">
+    <span id="compareDockText" style="font-size:0.88rem;font-weight:600;"></span>
+    <div style="display:flex;gap:0.5rem;">
+      <button type="button" class="btn btn-primary btn-sm" id="openCompareModalBtn">Compare Courses</button>
+      <button type="button" class="btn btn-outline-light btn-sm" id="clearCompareBtn">Clear</button>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="compareModal" aria-hidden="true" role="dialog" aria-labelledby="compareModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeCompareModal" aria-label="Close comparison dialog">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="eyebrow"><i class="fa-solid fa-code-compare"></i> Side-by-Side View</span>
+      <h2 id="compareModalTitle" style="font-size:1.55rem;margin-bottom:1rem;">Course Comparison</h2>
+      <div id="compareModalBody"></div>
+    </div>
+  </div>
+
+  <div id="footer-mount"></div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/comparison.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/quiz.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      if (window.Swiper) {
+        new window.Swiper(".roadmapSwiper", {
+          slidesPerView: 1,
+          spaceBetween: 20,
+          pagination: { el: ".swiper-pagination", clickable: true },
+          breakpoints: {
+            768: { slidesPerView: 2 },
+            1080: { slidesPerView: 3 }
+          }
+        });
+      }
+
+      const mount = document.getElementById("testimonialsMount");
+      if (!mount) return;
+      try {
+        const data = await window.SAMYAK_CONFIG.fetchJson("data/testimonials.json");
+        const list = data.testimonials || [];
+        if (!list.length) {
+          mount.innerHTML = `
+            <div class="notice-box" style="max-width:780px;margin-inline:auto;text-align:center;">
+              <h3 style="font-size:1.15rem;margin-bottom:0.45rem;">Verified Student Testimonials Section</h3>
+              <p style="margin-bottom:0.9rem;">
+                This section is ready to display authentic, student-approved testimonials stored in <code>data/testimonials.json</code>.
+                No fabricated reviews have been added.
+              </p>
+              <a href="contact.html" class="btn btn-secondary btn-sm">Visit Campus / Meet Counsellors</a>
+            </div>
+          `;
+        } else {
+          const esc = window.SAMYAK_CONFIG.escapeHtml;
+          mount.innerHTML = `
+            <div class="grid-3">
+              ${list
+                .map(
+                  (t) => `
+                    <article class="feature-card">
+                      <p style="font-style:italic;">"${esc(t.quote)}"</p>
+                      <strong>${esc(t.name)}</strong>
+                      <div style="font-size:0.84rem;color:var(--text-muted);">${esc(t.course)}</div>
+                    </article>
+                  `
+                )
+                .join("")}
+            </div>
+          `;
+        }
+      } catch {
+        mount.innerHTML = `<div class="notice-box">Testimonials data could not be loaded.</div>`;
+      }
+    });
+  </script>
+</body>
+</html>
